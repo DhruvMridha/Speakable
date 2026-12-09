@@ -79,16 +79,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Speakable — Learn to speak any language, not just memorize it" },
+      { title: "Speakyy — Learn to speak any language, not just memorize it" },
       {
         name: "description",
         content:
           "Voice practice for English, Spanish, French and Hindi with conversation-based feedback and local session history.",
       },
-      { name: "author", content: "Speakable" },
+      { name: "author", content: "Speakyy" },
       {
         property: "og:title",
-        content: "Speakable — Learn to speak any language, not just memorize it",
+        content: "Speakyy — Learn to speak any language, not just memorize it",
       },
       {
         property: "og:description",
@@ -99,7 +99,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Speakable — Learn to speak any language, not just memorize it",
+        content: "Speakyy — Learn to speak any language, not just memorize it",
       },
       {
         name: "twitter:description",
